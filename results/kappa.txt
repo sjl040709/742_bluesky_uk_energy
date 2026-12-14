@@ -1,0 +1,29 @@
+utf-8 failed: UnicodeDecodeError
+utf-8-sig failed: UnicodeDecodeError
+cp1252 failed: UnicodeDecodeError
+Loaded with encoding: latin-1
+Re-saved as UTF-8: /content/bluesky_uk_energy/validation_sample.csv
+
+Valid labelled samples: 132
+Cohen's kappa: 0.350
+
+Confusion matrix (rows = human, cols = VADER):
+          positive  neutral  negative
+positive        36        1         1
+neutral         27       13         5
+negative        24        1        24
+
+Per-class precision / recall / f1:
+              precision    recall  f1-score   support
+
+    positive       0.41      0.95      0.58        38
+     neutral       0.87      0.29      0.43        45
+    negative       0.80      0.49      0.61        49
+
+    accuracy                           0.55       132
+   macro avg       0.69      0.58      0.54       132
+weighted avg       0.71      0.55      0.54       132
+
+
+Human-negative posts classified as positive by VADER: 24/49 (49.0%)
+Human-positive posts correctly classified by VADER: 36/38 (94.7%)
